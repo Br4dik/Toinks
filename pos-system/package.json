@@ -1,0 +1,28 @@
+{
+  "name": "pos-system",
+  "version": "1.0.0",
+  "description": "A Point of Sale system with Head Office functionality and printer communication",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "head-office": "node head-office/server.js",
+    "pos-terminal": "node pos-terminal/server.js",
+    "printer-service": "node printer-service/service.js"
+  },
+  "keywords": ["pos", "point-of-sale", "head-office", "receipt-printer"],
+  "author": "POS System Developer",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "axios": "^1.5.0",
+    "node-thermal-printer": "^4.2.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
